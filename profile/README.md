@@ -1,7 +1,10 @@
 # F-AI
 
 ## About
-Technology-focused organization dedicated to developing modern applications, developer tools, and experimental projects. We explore the intersection of software engineering, artificial intelligence, and user-focused design to create practical and forward-thinking solutions. We arent an actual company but simply a team that just build things
+Technology-focused organization dedicated to developing modern applications, developer tools, and experimental projects. We explore the intersection of software engineering, artificial intelligence, and user-focused design to create practical and forward-thinking solutions. 
+
+##We arent an actual company but simply a team that just build things.
+
 <br>
 
 ## (Previously forgebuilds and lumorix studios. went through renaming)
